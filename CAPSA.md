@@ -1,3 +1,14 @@
 ### Lien vers le tutoriel YouTube :
 
 # [![alt HATCLIC-Tutoriel Capsa](https://raw.githubusercontent.com/Lob2018/Capsa/master/Capsa-visuel.jpg)](https://youtu.be/ZEGSQE9mFcw)
+
+### Données
+
+Même après une désinstallation complète de Capsa, et par sécurité, toutes vos données resteront disponibles dans le fichier **Capsa.db**, disponible à cet emplacement :
+
+C:/Users/**Nom de votre compte utilisateur**/AppData/Roaming/Capsa/Capsa.db
+
+Vous devrez afficher les fichiers, et dossiers cachés dans l'explorateur de fichiers Windows :
+Onglet affichage > Afficher/Masquer > Éléments masqués.
+
+**Si vous souhaitez supprimer toutes vos données, supprimez le fichier Capsa.db, et redémarrez Capsa.**
