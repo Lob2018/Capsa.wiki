@@ -14,6 +14,11 @@ Onglet Affichage > Afficher/Masquer > Éléments masqués.
 
 **Si vous souhaitez supprimer toutes vos données Capsa, supprimez le fichier Capsa.db, et redémarrez Capsa.**
 
-### Numérotation des factures
+### Numérotation des factures (AAAA année, MM mois, AI auto incrémentation)
 
-La numérotation des factures est réinitialisée tous les ans.
+La numérotation des factures est réinitialisée tous les ans, au format : 
+Facture : F-AAAA-MM-AI
+Facture annulée : FERR-AAAA-MM-AI
+Facture rectificative : FR-AAAA-MM-AI
+
+Devis (numérotation individuelle) : D-AAAA-MM-AI
