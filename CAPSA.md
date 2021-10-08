@@ -16,7 +16,7 @@ Onglet Affichage > Afficher/Masquer > Éléments masqués.
 
 ### Numérotation des factures (AAAA année, MM mois, AI numéro auto incrémenté)
 
-L'auto incrémentation des factures, est réinitialisée tous les ans au format : 
+L'auto incrémentation des factures, est réinitialisée tous les ans, et les documents sont au format : 
 
 Facture : F-AAAA-MM-AI (ex. F-2021-01-1)
 
