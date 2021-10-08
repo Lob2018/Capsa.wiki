@@ -12,7 +12,7 @@ Pour y accéder, vous devrez afficher les fichiers, et dossiers cachés dans l'e
 
 Onglet Affichage > Afficher/Masquer > Éléments masqués.
 
-**Si vous souhaitez supprimer toutes vos données Capsa, supprimez le fichier Capsa.db, et redémarrez Capsa.**
+**Si vous souhaitez supprimer définitivement toutes vos données saisies dans Capsa, supprimez le fichier Capsa.db, et redémarrez Capsa si vous souhaitez vous en servir de nouveau.**
 
 ### Numérotation des factures (AAAA année, MM mois, AI auto incrémentation)
 
