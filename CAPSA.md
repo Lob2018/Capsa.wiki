@@ -14,7 +14,7 @@ Onglet Affichage > Afficher/Masquer > Éléments masqués.
 
 **Si vous souhaitez supprimer définitivement toutes vos données saisies dans Capsa, supprimez le fichier Capsa.db, et redémarrez Capsa avant de vous en servir de nouveau.**
 
-### Numérotation des factures (AAAA année, MM mois, AI auto incrémentation)
+### Numérotation des factures (AAAA année, MM mois, AI numéro auto incrémenté)
 
 L'auto incrémentation des factures, est réinitialisée tous les ans au format : 
 
